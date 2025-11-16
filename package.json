@@ -1,0 +1,13 @@
+{
+  "name": "wedding-website",
+  "version": "1.0.0",
+  "description": "A beautiful wedding website with RSVP functionality",
+  "scripts": {
+    "dev": "npx serve -l 3000",
+    "start": "npx serve -l 3000"
+  },
+  "keywords": ["wedding", "rsvp", "website"],
+  "author": "",
+  "license": "MIT"
+}
+
